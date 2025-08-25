@@ -1,0 +1,16 @@
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\bin\Debug\Student Record System.exe.config
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\bin\Debug\Student Record System.exe
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\bin\Debug\Student Record System.pdb
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\bin\Debug\Student Record System.xml
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\bin\Debug\MySql.Data.dll
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\bin\Debug\MySql.Data.Entity.dll
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\obj\Debug\Student Record System.vbprojResolveAssemblyReference.cache
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\obj\Debug\Student_Record_System.Resources.resources
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\obj\Debug\Student Record System.vbproj.GenerateResource.Cache
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\obj\Debug\Student Record System.exe
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\obj\Debug\Student Record System.xml
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\obj\Debug\Student Record System.pdb
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\obj\Debug\Student_Record_System.main.resources
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\obj\Debug\Student_Record_System.frm_login.resources
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\obj\Debug\Student_Record_System.Frm_registervb.resources
+C:\Users\ASUS\OneDrive\Documents\Visual Studio 2013\Projects\Student Record System\Student Record System\obj\Debug\Student_Record_System.user_log.resources
